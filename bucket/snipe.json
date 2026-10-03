@@ -1,17 +1,17 @@
 {
-    "version": "140.0.7339.127",
+    "version": "140.0.7339.129",
     "description": "A private, de-Googled web browser built on Ungoogled Chromium with zero telemetry, uBlock Origin and Ruffle/Flash built in. Runs on Windows XP through 11.",
     "homepage": "https://browser.snipeoffice.org/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/steve12345585/snipe-x64-base/releases/download/v140.0.7339.127/SnipeBrowser-140.0.7339.127-win-x64-portable.zip",
-            "hash": "e8bb81b37f202488f9d382a7217c774ea1664177e4cab0b8afc114b932ec4c2d",
+            "url": "https://archive.org/download/snipebrowser-140.0.7339.129-win-x64/SnipeBrowser-140.0.7339.129-win-x64-portable.zip",
+            "hash": "d62c15e9b67fc3e1994c15f50afa8d1ccc1d665aabbefaacf5843bf296ca1b02",
             "extract_dir": "Snipe"
         },
         "32bit": {
-            "url": "https://github.com/steve12345585/snipe-x64-base/releases/download/v140-32bit/SnipeBrowser-140.0.7339.127-win-x86-portable.zip",
-            "hash": "fb0cc30199f9049be47e428de9c0977a3631b04937397d6c0c1af688d2853876",
+            "url": "https://archive.org/download/snipe-browser-140.0.7339.129-win-x-86-portable/SnipeBrowser-140.0.7339.129-win-x86-portable.zip",
+            "hash": "f3ff8f10ea9c54a4bdeab99c6b16cc147a9f59453a48a12fcbb0e499b2a36f15",
             "extract_dir": "Snipe"
         }
     },
